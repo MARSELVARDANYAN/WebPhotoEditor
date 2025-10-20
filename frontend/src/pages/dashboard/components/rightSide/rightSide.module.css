@@ -1,0 +1,133 @@
+/* .ContainerRightSide {
+  width: 22%;
+  height: 90%;
+  background: #161b22;
+  color: #fff;
+  padding: 10px;
+  border: #30363d solid 1px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 15px;
+} */
+
+.settingsPanel {
+  padding: 20px;
+  background-color: #0f1217;
+  color: #ffffff;
+  border-radius: 8px;
+  width: 300px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  border: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 90%;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+  border-bottom: 1px solid #3a3f47;
+  padding-bottom: 5px;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.inputItem label {
+  display: block;
+  font-size: 0.8em;
+  color: #bbbbbb;
+  margin-bottom: 5px;
+}
+
+.inputItem input {
+  padding: 8px;
+  border: 1px solid #444;
+  background-color: #282c34;
+  color: white;
+  border-radius: 4px;
+  font-size: 1em;
+  box-sizing: border-box;
+  width: 80px;
+}
+
+#colorInput {
+  width: 100px;
+}
+
+.panelButton {
+  padding: 8px 12px;
+  background-color: #3a3f47;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 0.9em;
+  text-align: center;
+}
+
+.panelButton:hover {
+  background-color: #4c535d;
+}
+
+.iconButton {
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  border: none;
+  border-radius: 4px;
+  background-color: #3a3f47;
+  cursor: pointer;
+}
+
+.iconButton.active {
+  background-color: #007bff;
+}
+
+.exportGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.exportGroup .panelButton {
+  flex-grow: 1;
+}
+
+/* NEW: Toolbar for Share / Download / Export */
+.bottomToolbar {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #3a3f47;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.toolbarButton {
+  background-color: #2a2f36 !important;
+  border-radius: 8px !important;
+  transition: background-color 0.2s;
+}
+
+.toolbarButton:hover {
+  background-color: #3a3f47 !important;
+}

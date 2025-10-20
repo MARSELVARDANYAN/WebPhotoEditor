@@ -1,0 +1,9 @@
+.FooterContainer {
+  width: 100%;
+  min-height: 70px;
+  background: #161b22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #30363d;
+}

@@ -1,0 +1,102 @@
+.loginPage {
+  width: 400px;
+  height: 450px;
+  display: flex;
+  background: #162a50;
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  border: 1px solid #2563EB;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+  
+.socialLogin {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.socialBtn {
+    width: 33%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    background: #0D1117;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    
+}
+
+.input{
+    padding: 10px 12px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    color: #e5e7eb;
+    font-size: 1rem;
+    background: #0F172A;
+}
+
+.input:focus {
+    outline: none;
+    border: 2px solid #2563EB;
+}
+
+.loginBtn{
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    background: #06B6D4;
+    color: white;
+    cursor: pointer;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.forgotPassword {
+    color: #94A3B8;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.createAccountBtn {
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: 1px solid #2563EB;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    background: #0D1117;
+}

@@ -1,0 +1,13 @@
+.ContainerDashboard{
+    display: flex;
+    flex-direction: column;
+    background: #161b22;
+    height: 100%;
+    width: 100%;
+}
+
+
+.content{
+    flex: 1;
+    display: flex; 
+}
